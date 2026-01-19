@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ Coffee House</h1>
+    <div class="cart">
+        🛒 Cart: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="products">
+    <div class="card">
+        <h3>Espresso</h3>
+        <p>₹120</p>
+        <button onclick="addToCart('Espresso', 120)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <h3>Cappuccino</h3>
+        <p>₹150</p>
+        <button onclick="addToCart('Cappuccino', 150)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <h3>Latte</h3>
+        <p>₹180</p>
+        <button onclick="addToCart('Latte', 180)">Add to Cart</button>
+    </div>
+</section>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
